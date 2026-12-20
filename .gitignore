@@ -1,0 +1,4 @@
+config.json
+Screenshot*
+*.png
+__pycache__/
